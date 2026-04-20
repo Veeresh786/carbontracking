@@ -1,0 +1,75 @@
+/* css/dashboard.css */
+.dashboard-header {
+  max-width: 1280px;
+  margin: 2rem auto 0;
+  padding: 0 2rem;
+}
+
+.summary-cards {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin: 2rem 0;
+}
+
+.card {
+  background: white;
+  border-radius: 1.5rem;
+  padding: 1.5rem;
+  flex: 1;
+  min-width: 180px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+  border: 1px solid #e9eef3;
+  transition: all 0.2s;
+}
+
+.card h3 {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #5b6e8c;
+  margin-bottom: 0.5rem;
+}
+
+.card .value {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.card .unit {
+  font-size: 0.9rem;
+  color: #6c86a3;
+}
+
+.trend-up { color: #e53e3e; }
+.trend-down { color: #2b9348; }
+
+.chart-container {
+  background: white;
+  border-radius: 1.5rem;
+  padding: 1.5rem;
+  margin: 2rem 0;
+  border: 1px solid #edf2f7;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.02);
+}
+
+canvas {
+  max-height: 350px;
+  width: 100%;
+}
+
+.quick-actions {
+  display: flex;
+  gap: 1rem;
+  margin: 1rem 0 2rem;
+}
+
+.btn-icon {
+  background: #eff6ff;
+  padding: 0.6rem 1.4rem;
+  border-radius: 2rem;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #2b6e3c;
+}

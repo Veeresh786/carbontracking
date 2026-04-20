@@ -1,0 +1,100 @@
+{
+  "emissions": [
+    {
+      "id": 1700000000001,
+      "category": "electricity",
+      "amount": 320,
+      "date": "2026-04-10",
+      "notes": "Monthly apartment usage",
+      "co2e": 74.56
+    },
+    {
+      "id": 1700000000002,
+      "category": "transport_car",
+      "amount": 85,
+      "date": "2026-04-12",
+      "notes": "Commute to work and back",
+      "co2e": 16.32
+    },
+    {
+      "id": 1700000000003,
+      "category": "flight",
+      "amount": 450,
+      "date": "2026-04-05",
+      "notes": "Domestic round trip",
+      "co2e": 51.75
+    },
+    {
+      "id": 1700000000004,
+      "category": "diet",
+      "amount": 8,
+      "date": "2026-04-14",
+      "notes": "Week of meat-heavy meals",
+      "co2e": 6.8
+    },
+    {
+      "id": 1700000000005,
+      "category": "waste",
+      "amount": 12,
+      "date": "2026-04-09",
+      "notes": "Household waste",
+      "co2e": 5.4
+    },
+    {
+      "id": 1700000000006,
+      "category": "electricity",
+      "amount": 280,
+      "date": "2026-04-03",
+      "notes": "Previous month catch-up",
+      "co2e": 65.24
+    },
+    {
+      "id": 1700000000007,
+      "category": "transport_car",
+      "amount": 45,
+      "date": "2026-04-07",
+      "notes": "Grocery trips",
+      "co2e": 8.64
+    },
+    {
+      "id": 1700000000008,
+      "category": "diet",
+      "amount": 5,
+      "date": "2026-04-01",
+      "notes": "Plant-based meals mostly",
+      "co2e": 4.25
+    },
+    {
+      "id": 1700000000009,
+      "category": "flight",
+      "amount": 210,
+      "date": "2026-03-28",
+      "notes": "Short business trip",
+      "co2e": 24.15
+    },
+    {
+      "id": 1700000000010,
+      "category": "waste",
+      "amount": 8,
+      "date": "2026-03-30",
+      "notes": "Recycling improved",
+      "co2e": 3.6
+    }
+  ],
+  "user_goal": {
+    "monthly_target_kg": 85,
+    "reminder_enabled": true
+  },
+  "emission_factors": {
+    "electricity": 0.233,
+    "transport_car": 0.192,
+    "flight": 0.115,
+    "diet": 0.85,
+    "waste": 0.45
+  },
+  "tips": [
+    "Switch to LED bulbs to reduce electricity emissions by up to 15%.",
+    "Carpooling twice a week can cut transport emissions by 30%.",
+    "A plant-rich meal saves ~0.85kg CO₂e compared to a meat-based one."
+  ]
+}

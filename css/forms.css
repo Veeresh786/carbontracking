@@ -1,0 +1,75 @@
+/* css/forms.css */
+.form-container {
+  max-width: 680px;
+  margin: 3rem auto;
+  background: white;
+  border-radius: 2rem;
+  padding: 2rem 2.5rem;
+  box-shadow: 0 20px 35px -12px rgba(0,0,0,0.05);
+  border: 1px solid #eef2ff;
+}
+
+.form-title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 1.8rem;
+  text-align: center;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+label {
+  font-weight: 500;
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #1e293b;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border-radius: 1rem;
+  border: 1px solid #cfdfe9;
+  background: #ffffff;
+  font-family: inherit;
+  transition: 0.2s;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #2b9348;
+  box-shadow: 0 0 0 3px rgba(43,147,72,0.2);
+}
+
+.btn-submit {
+  background: #2b9348;
+  color: white;
+  border: none;
+  padding: 0.9rem;
+  width: 100%;
+  border-radius: 3rem;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+.auth-switch {
+  text-align: center;
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+}
+
+.message-toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #1f2937;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 60px;
+  font-size: 0.85rem;
+  z-index: 1000;
+}
